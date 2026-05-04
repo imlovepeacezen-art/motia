@@ -25,7 +25,7 @@
     "@motiadev/ui": "workspace:*",
     "driver.js": "^1.3.6",
     "tw-animate-css": "^1.2.9",
-    "uuid": "^11.1.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "jest": "29.7.0",
