@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@motiadev/stream-client": "workspace:*",
-    "uuid": "^11.1.0",
+    "uuid": "^14.0.0",
     "ws": "^8.18.2"
   },
   "devDependencies": {

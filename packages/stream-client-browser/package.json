@@ -10,7 +10,7 @@
     "lint": "eslint --config ../../eslint.config.js"
   },
   "dependencies": {
-    "uuid": "^11.1.0",
+    "uuid": "^14.0.0",
     "@motiadev/stream-client": "workspace:*"
   },
   "devDependencies": {
